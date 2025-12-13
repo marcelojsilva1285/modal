@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Modal</title>
+   
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="show-modal" >Abrir modal</button>
+  
+  <dialog id="modal-Id">
+    <button id="btn-close" class="close">
+      <i class='bx  bx-x-circle'></i> 
+    </button>
+    <div class="modal-header">
+      <i class='bx  bx-user'></i> 
+      <h1>User Login</h1>
+    </div>
+    <form>
+      
+      <div class="input-infos">
+        <div class="input">          
+            <i class='bx  bx-envelope'></i>           
+          <input id="email" type="email" placeholder="Email ID"> 
+        </div>
+
+        <div class="input">
+          <i class='bx  bx-lock-keyhole'></i> 
+          <input type="password" placeholder="Password"> 
+        </div>
+      </div>
+
+      <div class="forgot">
+        <div class="remember">
+          <input id="remember" type="checkbox">
+          <label for="remember">Remenber-me</label>
+        </div>
+        <a href="#">Forgot Password?</a>
+      </div>
+      <button class="login">Login</button>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
